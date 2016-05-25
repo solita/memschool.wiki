@@ -10,7 +10,7 @@ Jonka jälkeen gui-hirvityksen pitäisi käynnistyä. Valitettavasti en suoraan 
 
 [[https://github.com/juhofriman/memschool/blob/master/wiki-images/jvisualvm-1.png|alt=octocat]]
 
-Pyörivän jvm-prosessin monitorointi on niinkin yksinkertaista, että käynnistät prosessin ja avaat jvisualvm:n listauksesta halutun prosessin. Huomaa, että prosessin on oltava pitkäaikainen siten, ettei se vaan sammu esim. sekunnin jälkeen käynnistyksestä.
+Pyörivän jvm-prosessin monitorointi on niinkin yksinkertaista, että käynnistät prosessin ja avaat jvisualvm:n listauksesta halutun prosessin. Softa osaa siis lähes maagisesti haistella koneella pyörivät jvm-instanssit. Huomaa, että prosessin on oltava pitkäaikainen siten, ettei se vaan sammu esim. sekunnin jälkeen käynnistyksestä.
 
 [[https://github.com/juhofriman/memschool/blob/master/wiki-images/jvisualvm-2.png|alt=octocat]]
 
