@@ -1,0 +1,1 @@
+Tähän wikiin on kasattu asioita Solitan "muistikoulu" dojoa varten.
