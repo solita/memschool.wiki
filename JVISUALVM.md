@@ -1,0 +1,1 @@
+JDK:n mukana tulee jvisualvm niminen pikku ohjelma, jolla pystyy monitoroimaan JVM:ää yllättävänkin kattavasti. Ei siis ole tarvetta välttämättä etsiä kolmannen osapuolen tuottamaa monitorointisoftaa - niistä on toki aivan varmasti hyötyä.
